@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Special Love Surprise ❤️</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="bg_heart"></div>
+
+    <div class="container">
+        <div id="intro">
+            <h1>🌸 A Surprise Just For You 🌸</h1>
+            <p>Hehe a nickname which melts your heart when i say it... 💖</p>
+            <input type="text" id="herName" placeholder=" your nickname here plsss!!!!!" />
+            <button onclick="startConversation()">Start 💌</button>
+        </div>
+
+       <div id="conversation" class="hidden">
+    <div class="message" id="msg1">If love were a color, which one would be us? ❤️💛💖</div>
+    
+    <div id="colorOptions">
+        <button onclick="selectColor('Red ❤️', 100)">Red ❤️</button>
+        <button onclick="selectColor('Pink 💖', 90)">Pink 💖</button>
+        <button onclick="selectColor('Purple 💜', 80)">Purple 💜</button>
+        <button onclick="selectColor('Orange 🧡', 70)">Orange 🧡</button>
+        <button onclick="selectColor('Yellow 💛', 60)">Yellow 💛</button>
+    </div>
+</div>
+<div id="askCard" class="hidden">
+    <div class="message" id="askMsg">btw i want to say something...can i 😄? </div>
+    <input type="text" id="reply1" placeholder="..." />
+    <button id="sendBtn" onclick="nextMessage(1)">Send</button>
+</div>
+
+        <div id="cards" class="hidden">
+            <div class="card" id="card1">
+                <div class="card-icon">❤️</div>
+                <h2>Love 💌</h2>
+                <p>My Pyarii  <span id="name1"></span>🥰,<br>Every day, no matter how busy or quiet, my thoughts always find their way back to you ❤️. You’re the reason my ordinary moments feel special ✨, the reason my heart feels full even when we are far apart 🤍
+
+I don’t need big things from you... your happiness itself is the greatest gift for me 🥹💕. Just knowing you’re smiling somewhere makes my world lighter 🌸😊.
+<br> This distance may test us ⏳, but it also proves how strong we truly are 💪💞. And in every mile between us, my love only grows deeper 🌹...<br>
+You’re not just in my life... you are my life’s most precious part 💖👩‍❤️‍👨. Always and forever, it’s you ♾️❤️</p>
+                <button onclick="nextCard(1)">Next</button>
+            </div>
+
+            <div class="card hidden" id="card2">
+                <div class="card-icon">🙇‍♂️</div>
+                <h2>🙇‍♂️ Sorry</h2>
+                <p>I know sometimes it feels like I’m not as present as I should be 💔. Every day, whether busy or quiet, my heart misses you 😭❤️.
+                <br> I understand we don’t talk as much sometimes… and I’m truly sorry for that 🤍. But one thing is certain.. you will always be important to me 🌷. Without you, my days feel incomplete yrr.
+                <br> Just wanted to say… you truly matter to me 💕... thank you for just being you 💕. I don’t want to lose this bond we share🥺.</p>
+                <button onclick="nextCard(2)">Next</button>
+            </div>
+
+            <div class="card hidden" id="card3">
+                <div class="card-icon">🌷</div>
+                <h2>🌷 </h2>
+                <p>I promise to make you smile when you least expect it, to listen when you need me, and to stay by your side even in the quiet moments 🌸.
+                <br>I know you have your own struggles, and I don’t want to add pressure or be a burden… I just want to be your peace ❤️.</p>
+                <button onclick="nextCard(3)">Next</button>
+            </div>
+            <div class="card hidden" id="card4">
+                <div class="card-icon">🎁</div>
+                <h2>My promise to you💍</h2>
+                <p>No matter the distance... no matter the challenges we face, my heart stays with you ❤️🥺.
+I can’t promise life will be easy, but I can promise that my love will be steady, true, and unwavering...<br>You are not just someone I care for... you are someone I’m committed to, in every sense of the word 🌹<br>Through all uncertainties, I’ll choose us… always💞</p>
+</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
